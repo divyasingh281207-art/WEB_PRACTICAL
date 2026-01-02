@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 12 (Short Version)</title>
+</head>
+<body>
+
+<h2>JavaScript Programs (Short)</h2>
+
+<script>
+
+// a) Voting eligibility
+let age = prompt("Enter age:");
+document.write((age >= 18) ? "Eligible to vote<br><br>" : "Not eligible<br><br>");
+
+// b) Even or odd
+let n = prompt("Enter a number:");
+document.write((n % 2 == 0) ? "Even<br><br>" : "Odd<br><br>");
+
+// c) Sum of first 10 natural numbers
+let sum1 = 0;
+for (let i = 1; i <= 10; i++) sum1 += i;
+document.write("Sum of 1 to 10 = " + sum1 + "<br><br>");
+
+// d) Sum of first 10 even numbers
+let sum2 = 0;
+for (let i = 1; i <= 10; i++) sum2 += i * 2;
+document.write("Sum of first 10 even numbers = " + sum2 + "<br><br>");
+
+// e) Prime or not
+let x = prompt("Enter number to check prime:");
+let prime = true;
+for (let i = 2; i <= x / 2; i++) if (x % i == 0) { prime = false; break; }
+document.write(prime ? "Prime<br><br>" : "Not Prime<br><br>");
+
+</script>
+
+</body>
+</html>
